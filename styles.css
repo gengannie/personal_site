@@ -972,10 +972,9 @@ button {
   background: #f5f5f7;
 }
 
-/* 3. Bay Life Silicon Valley Sandbox, Mini Fridge Deep Space Gallery & Denier Lab Velvet Studio Gallery */
+/* 3. Bay Life Silicon Valley Sandbox & Mini Fridge Deep Space Gallery */
 #baylife .baylife-screenshots,
-#fridge .fridge-screenshots,
-#denier .denier-screenshots {
+#fridge .fridge-screenshots {
   display: flex;
   flex-wrap: nowrap;
   justify-content: flex-start;
@@ -1000,19 +999,13 @@ button {
   background: #0f172a;
 }
 
-#denier .denier-screenshots {
-  background: #1a1723;
-}
-
 #baylife .baylife-screenshots::-webkit-scrollbar,
-#fridge .fridge-screenshots::-webkit-scrollbar,
-#denier .denier-screenshots::-webkit-scrollbar {
+#fridge .fridge-screenshots::-webkit-scrollbar {
   display: none;
 }
 
 #baylife .baylife-screenshots figure,
-#fridge .fridge-screenshots figure,
-#denier .denier-screenshots figure {
+#fridge .fridge-screenshots figure {
   display: flex;
   flex-direction: column;
   flex: 0 0 100%;
@@ -1032,13 +1025,8 @@ button {
   background: #0f172a;
 }
 
-#denier .denier-screenshots figure {
-  background: #1a1723;
-}
-
 #baylife .baylife-screenshots img,
-#fridge .fridge-screenshots img,
-#denier .denier-screenshots img {
+#fridge .fridge-screenshots img {
   display: block;
   width: 100%;
   height: auto;
@@ -1054,13 +1042,8 @@ button {
   background: #0f172a;
 }
 
-#denier .denier-screenshots img {
-  background: #1a1723;
-}
-
 #baylife .baylife-screenshots figcaption,
-#fridge .fridge-screenshots figcaption,
-#denier .denier-screenshots figcaption {
+#fridge .fridge-screenshots figcaption {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1080,14 +1063,8 @@ button {
   font-weight: 500;
 }
 
-#denier .denier-screenshots figcaption span:last-child {
-  color: #e07a9a;
-  font-weight: 500;
-}
-
 #baylife .baylife-gallery-controls,
-#fridge .fridge-gallery-controls,
-#denier .denier-gallery-controls {
+#fridge .fridge-gallery-controls {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -1106,15 +1083,9 @@ button {
   color: #94a3b8;
 }
 
-#denier .denier-gallery-controls {
-  background: #14121c;
-  color: #b5afc4;
-}
-
-/* Shared Apple Pill Gallery Controls (Bay Life, Staridol, Denier Lab, Doodle Dolls, Mini Fridge) */
+/* Shared Apple Pill Gallery Controls (Bay Life, Staridol, Doodle Dolls, Mini Fridge) */
 .baylife-gallery-hint,
 .staridol-gallery-hint,
-.denier-gallery-hint,
 .doodle-gallery-hint,
 .fridge-gallery-hint {
   font-family: var(--font-mono);
@@ -1125,7 +1096,6 @@ button {
 
 .baylife-gallery-actions,
 .staridol-gallery-actions,
-.denier-gallery-actions,
 .doodle-gallery-actions,
 .fridge-gallery-actions {
   display: flex;
@@ -1135,7 +1105,6 @@ button {
 
 .baylife-gallery-count,
 .staridol-gallery-count,
-.denier-gallery-count,
 .doodle-gallery-count,
 .fridge-gallery-count {
   min-width: 54px;
@@ -1149,7 +1118,6 @@ button {
 
 .baylife-gallery-actions button,
 .staridol-gallery-actions button,
-.denier-gallery-actions button,
 .fridge-gallery-actions button {
   display: grid;
   place-items: center;
@@ -1168,7 +1136,6 @@ button {
 
 .baylife-gallery-actions button:hover:not(:disabled),
 .staridol-gallery-actions button:hover:not(:disabled),
-.denier-gallery-actions button:hover:not(:disabled),
 .fridge-gallery-actions button:hover:not(:disabled) {
   background: rgba(255, 255, 255, 0.18);
   transform: scale(1.05);
@@ -1198,7 +1165,6 @@ button {
 
 .baylife-gallery-actions button:disabled,
 .staridol-gallery-actions button:disabled,
-.denier-gallery-actions button:disabled,
 .doodle-gallery-actions button:disabled,
 .fridge-gallery-actions button:disabled {
   opacity: 0.28;
@@ -1916,14 +1882,12 @@ button {
 
   #baylife .baylife-screenshots figure,
   #dolls .doodle-game-shots figure,
-  #denier .denier-screenshots figure,
   #fridge .fridge-screenshots figure {
     padding: 10px;
   }
 
   #baylife .baylife-gallery-controls,
   #staridol .staridol-gallery-controls,
-  #denier .denier-gallery-controls,
   #dolls .doodle-gallery-controls,
   #fridge .fridge-gallery-controls {
     padding: 0 12px;
@@ -1932,7 +1896,6 @@ button {
 
   .baylife-gallery-hint,
   .staridol-gallery-hint,
-  .denier-gallery-hint,
   .doodle-gallery-hint,
   .fridge-gallery-hint {
     font-size: 8.5px;
